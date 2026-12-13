@@ -1,7 +1,7 @@
 class Kirictl < Formula
-  desc "CLI for managing Kiri Linux machines and Kiri Fleet clusters"
+  desc "CLI for managing Kiri Linux clusters, nodes, and fleets"
   homepage "https://runkiri.com/kiri-linux/"
-  version "0.2.0-beta.1"
+  version "0.2.0-beta.2"
   license "Apache-2.0"
 
   livecheck do
@@ -11,25 +11,25 @@ class Kirictl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.1/kirictl-v0.2.0-beta.1-darwin-arm64.tar.gz"
-      sha256 "01fe298d8534b76e2ff217970a97cb3fcdec984764343c430ec9a3d4b04c4b31"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-darwin-arm64.tar.gz"
+      sha256 "b5d3d5524642cf1a825bd08f8d677816a40f34b2616fe125b714e9948d7a4a42"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.1/kirictl-v0.2.0-beta.1-darwin-amd64.tar.gz"
-      sha256 "701652bbe8b888bea507a3359a670cddc77a6e4bc8dcbcfcaf6879ee2ab4939c"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-darwin-amd64.tar.gz"
+      sha256 "e46f04896223bbc69a9fe2947bbfbb063a2cb0b21f4834ad5b8ecda80a6418ea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.1/kirictl-v0.2.0-beta.1-linux-arm64.tar.gz"
-      sha256 "c807de707dafa05ce45123bdcb9719b8372cd072cccd50e2f785e4d8d4e942a2"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-linux-arm64.tar.gz"
+      sha256 "39a1dc517f8db67d616de2eac62348fbbe0225e2ea65948528356283af2fa3a6"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.1/kirictl-v0.2.0-beta.1-linux-amd64.tar.gz"
-      sha256 "52d7d77fd314fe6887f68e3390e756ac9f30c1eef6907a88f6e24676accbce2d"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-linux-amd64.tar.gz"
+      sha256 "a84ca2d4e8f01bde53641e8113f5b69fbb949277b020aed9471623dcf93616e1"
     end
   end
 
