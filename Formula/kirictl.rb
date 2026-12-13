@@ -1,7 +1,7 @@
 class Kirictl < Formula
   desc "CLI for managing Kiri Linux clusters, nodes, and fleets"
-  homepage "https://runkiri.com/kiri-linux/"
-  version "0.2.0-beta.2"
+  homepage "https://os.runkiri.com/"
+  version "0.2.0-beta.3"
   license "Apache-2.0"
 
   livecheck do
@@ -11,25 +11,25 @@ class Kirictl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-darwin-arm64.tar.gz"
-      sha256 "b5d3d5524642cf1a825bd08f8d677816a40f34b2616fe125b714e9948d7a4a42"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-darwin-arm64.tar.gz"
+      sha256 "369a427a6f5b77cf3aae53a32085a46f9202af6f6443d323d17fc130222ea23a"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-darwin-amd64.tar.gz"
-      sha256 "e46f04896223bbc69a9fe2947bbfbb063a2cb0b21f4834ad5b8ecda80a6418ea"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-darwin-amd64.tar.gz"
+      sha256 "17076871985972820caf80ab7404d2d09f4436b91441233f1ab8aef06055db8e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-linux-arm64.tar.gz"
-      sha256 "39a1dc517f8db67d616de2eac62348fbbe0225e2ea65948528356283af2fa3a6"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-linux-arm64.tar.gz"
+      sha256 "1d0f008c71456ea46fb68d5ab5d57567882fc75bd40f5d9036ae97f700d0b0c6"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.2/kirictl-v0.2.0-beta.2-linux-amd64.tar.gz"
-      sha256 "a84ca2d4e8f01bde53641e8113f5b69fbb949277b020aed9471623dcf93616e1"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-linux-amd64.tar.gz"
+      sha256 "83a9019143d4fd0895ed3c5aeeb38ac89d22fc27ff1cd074e5c9477aeef80a5d"
     end
   end
 
