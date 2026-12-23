@@ -12,13 +12,13 @@ class Kiri < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-arm64.tar.gz"
-      sha256 "530e0c8e2eddbf4335255670c40f1fc89de0f98e3d9946b86132f22a022a9500"
+      url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-arm64.tar.gz"
+      sha256 "9178d9fd11007ba68032990131f749f858ff1c67d35fe709a70b27911622a885"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-x86_64.tar.gz"
-      sha256 "074ca7bf243f07fbe901bc4d16969898cca4f2aa8b0796b30f27c887bdbee23a"
+      url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.tar.gz"
+      sha256 "f92b9426fcd0a057de75b97dff46414f1d8ce2bdace2dddbb774381e61de4b8e"
     end
   end
 

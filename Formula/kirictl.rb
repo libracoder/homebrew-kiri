@@ -1,7 +1,7 @@
 class Kirictl < Formula
   desc "CLI for managing Kiri Linux clusters, nodes, and fleets"
   homepage "https://os.runkiri.com/"
-  version "0.2.0-beta.3"
+  version "0.3.0-alpha.1"
   license "Apache-2.0"
 
   livecheck do
@@ -11,25 +11,25 @@ class Kirictl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-darwin-arm64.tar.gz"
-      sha256 "369a427a6f5b77cf3aae53a32085a46f9202af6f6443d323d17fc130222ea23a"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.3.0-alpha.1/kirictl-v0.3.0-alpha.1-darwin-arm64.tar.gz"
+      sha256 "627f22a835db3f27944c0153301831671874b4d982c0aa85cd70b066988fd99f"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-darwin-amd64.tar.gz"
-      sha256 "17076871985972820caf80ab7404d2d09f4436b91441233f1ab8aef06055db8e"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.3.0-alpha.1/kirictl-v0.3.0-alpha.1-darwin-amd64.tar.gz"
+      sha256 "47c64f1689d5fd2b7fe513c412f367eb5258cb6779eb3b40b08ffa0867bb93db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-linux-arm64.tar.gz"
-      sha256 "1d0f008c71456ea46fb68d5ab5d57567882fc75bd40f5d9036ae97f700d0b0c6"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.3.0-alpha.1/kirictl-v0.3.0-alpha.1-linux-arm64.tar.gz"
+      sha256 "2729fea8fcdc248f2ebdd1fe7c0faacfae4a37b965fa12dbce0a67b819287a6b"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-linux/releases/download/v0.2.0-beta.3/kirictl-v0.2.0-beta.3-linux-amd64.tar.gz"
-      sha256 "83a9019143d4fd0895ed3c5aeeb38ac89d22fc27ff1cd074e5c9477aeef80a5d"
+      url "https://github.com/libracoder/kiri-linux/releases/download/v0.3.0-alpha.1/kirictl-v0.3.0-alpha.1-linux-amd64.tar.gz"
+      sha256 "4c4ff90c84d5457ef25cb240ce855deaf0fb100fd6eb1204c8dafc398e1dc4d0"
     end
   end
 
