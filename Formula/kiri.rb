@@ -32,6 +32,7 @@ class Kiri < Formula
   service do
     run [opt_bin/"kiri", "daemon"]
     keep_alive true
+    process_type :interactive
     log_path var/"log/kiri.log"
     error_log_path var/"log/kiri.log"
   end
