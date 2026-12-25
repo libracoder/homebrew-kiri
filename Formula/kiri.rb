@@ -8,7 +8,7 @@ class Kiri < Formula
     strategy :github_latest
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   on_macos do
     on_arm do
