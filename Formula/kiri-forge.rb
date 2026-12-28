@@ -10,25 +10,25 @@ class KiriForge < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.5/kiri-forge-0.1.5-darwin-arm64.tar.gz"
-      sha256 "7f47453dc3544b4c196b80593ac5d3f06c535317b4cd9f3c8350543373684989"
+      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.6/kiri-forge-0.1.6-darwin-arm64.tar.gz"
+      sha256 "aef0909a41c80cea831b45bddeb4a225d86a131e698d4c0d475d1ee10433f456"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.5/kiri-forge-0.1.5-darwin-x86_64.tar.gz"
-      sha256 "a7f806c122d6bcb21792c7dfe909d5565369d09d282f4346b438ec9e229dbd53"
+      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.6/kiri-forge-0.1.6-darwin-x86_64.tar.gz"
+      sha256 "319ae72f92aea0b1c88bf73733fa80dcacc2a5ce2156525c1bf0e969cd28971d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.5/kiri-forge-0.1.5-linux-aarch64.tar.gz"
-      sha256 "e7c4f36d61306305f35ec69d730461c57cbf2c12aa01c077c79af4c606166961"
+      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.6/kiri-forge-0.1.6-linux-aarch64.tar.gz"
+      sha256 "04c97aedc68c94183b2f645bde1f6a26cec7d0949ee116553a7cceac53d3acfe"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.5/kiri-forge-0.1.5-linux-x86_64.tar.gz"
-      sha256 "d04a71d509112e3a895ac457f072b9d32dcbcede8f0378c0c855fa122740c5f6"
+      url "https://github.com/libracoder/kiri-forge/releases/download/v0.1.6/kiri-forge-0.1.6-linux-x86_64.tar.gz"
+      sha256 "fbfc17155766f38ad2f2769f1d87618e65c68352dad9b02bc264d495ed25ab87"
     end
   end
 
