@@ -10,22 +10,21 @@ class Kiri < Formula
 
   depends_on macos: :monterey
 
-  on_macos do
-    on_arm do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-arm64.tar.gz"
-      sha256 "9178d9fd11007ba68032990131f749f858ff1c67d35fe709a70b27911622a885"
-    end
+  on_arm do
+    url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-arm64.tar.gz"
+    sha256 "9178d9fd11007ba68032990131f749f858ff1c67d35fe709a70b27911622a885"
+  end
 
-    on_intel do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.tar.gz"
-      sha256 "f92b9426fcd0a057de75b97dff46414f1d8ce2bdace2dddbb774381e61de4b8e"
-    end
+  on_intel do
+    url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.tar.gz"
+    sha256 "f92b9426fcd0a057de75b97dff46414f1d8ce2bdace2dddbb774381e61de4b8e"
   end
 
   conflicts_with because: "both install Kiri and manage the Kiri engine", cask: "kiri"
 
   def install
-    libexec.install "Kiri.app"
+    # Homebrew enters Kiri.app, the archive's only top-level directory.
+    (libexec/"Kiri.app").install "Contents"
     bin.install_symlink libexec/"Kiri.app/Contents/MacOS/kiri"
   end
 
