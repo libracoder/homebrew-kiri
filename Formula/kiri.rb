@@ -12,13 +12,13 @@ class Kiri < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-arm64.tar.gz"
-      sha256 "9178d9fd11007ba68032990131f749f858ff1c67d35fe709a70b27911622a885"
+      url "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-arm64.tar.gz"
+      sha256 "752dbd00ba76a8d1566a7c15b15c6d8429328b01dc1a8753c1acb82683f953e4"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.tar.gz"
-      sha256 "f92b9426fcd0a057de75b97dff46414f1d8ce2bdace2dddbb774381e61de4b8e"
+      url "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-x86_64.tar.gz"
+      sha256 "969f5594f33217c14dc4949f128f188a32809bc8cc50d1dbccf18b1dc77c81ab"
     end
   end
 
@@ -27,6 +27,7 @@ class Kiri < Formula
   def install
     libexec.install "Kiri.app"
     bin.install_symlink libexec/"Kiri.app/Contents/MacOS/kiri"
+    bin.install_symlink libexec/"Kiri.app/Contents/MacOS/kiri" => "kbx"
   end
 
   service do
